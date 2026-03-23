@@ -1,0 +1,28 @@
+ticket_text,category,priority
+"My internet is not working properly",Technical,High
+"Unable to login to my account",Technical,Medium
+"App crashes when I open it",Technical,High
+"Website is loading very slowly",Technical,Low
+"I forgot my password",Technical,Low
+"Need help with software installation",Technical,Medium
+
+"I was charged twice for my purchase",Billing,High
+"Requesting refund for cancelled order",Billing,Medium
+"Payment failed but money deducted",Billing,High
+"Invoice not generated after payment",Billing,Medium
+"Need details of my last transaction",Billing,Low
+"Subscription not updated after payment",Billing,Medium
+
+"Very bad customer service experience",Complaint,Low
+"No response from support team",Complaint,Medium
+"My issue is not resolved yet",Complaint,High
+"Support team is too slow",Complaint,Low
+"Unsatisfied with the service provided",Complaint,Medium
+"Facing delay in response",Complaint,Medium
+
+"I want to upgrade my plan",General,Low
+"How to change my account details?",General,Low
+"Need information about pricing",General,Low
+"Do you offer discounts?",General,Low
+"How to contact customer support?",General,Low
+"Where can I see my usage stats?",General,Low
